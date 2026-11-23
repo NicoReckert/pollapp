@@ -1,0 +1,62 @@
+.highlights-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 321px;
+    height: 310px;
+    padding: 40px 18px;
+    border-top-right-radius: 80px;
+    background-color: #FAF5FE;
+
+    &:hover {
+        background-color: #F4E9FB;
+    }
+
+    &__body {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: column;
+        width: 233px;
+        height: 210px;
+    }
+
+    &__content {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__category {
+        font-family: 'Mulish-SemiBold';
+        font-size: 14px;
+        line-height: 100%;
+        color: #35273A;
+    }
+
+    &__title {
+        font-family: 'Mulish-Bold';
+        font-size: 26px;
+        line-height: 100%;
+        color: #35273A;
+    }
+
+    &__deadline-wrapper {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 3px 6px;
+        gap: 10px;
+        border-top-right-radius: 14px;
+        background-color: #FFCFA1;
+    }
+
+    &__deadline {
+        font-family: 'Mulish-Medium';
+        font-size: 14px;
+        line-height: 100%;
+        color: #35273A;
+    }
+}
