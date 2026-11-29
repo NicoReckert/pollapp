@@ -1,0 +1,79 @@
+.question {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+
+    background-color: white;
+
+    &__header {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: column;
+        gap: 3px;
+        width: 100%;
+    }
+
+    &__title {
+        font-family: 'Mulish-Bold';
+        font-size: 18px;
+        line-height: 100%;
+        color: #35273A;
+    }
+
+    &__hint {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding-left: 24px;
+        gap: 3px;
+        width: 100%;
+
+        &-text {
+            font-family: 'Mulish-Regular';
+            font-size: 14px;
+            line-height: 100%;
+            color: #35273A;
+        }
+    }
+
+    &__answers {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding-left: 8px;
+        gap: 8px;
+    }
+
+    &__list {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column;
+        list-style: none;
+        padding-left: 8px;
+        gap: 8px;
+    }
+
+    &__item {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    &__answer {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 8px;
+
+        &-text {
+            font-family: 'Mulish-Regular';
+            font-size: 16px;
+            line-height: 100%;
+            color: #35273A;
+        }
+    }
+}

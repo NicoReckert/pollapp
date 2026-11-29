@@ -3,10 +3,11 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-shrink: 0;
     width: 15px;
     height: 15px;
     border: 1.5px solid #35273A;
-    border-radius: 1.5px;
+    border-radius: 3px;
     background-color: #FFFFFF;
     cursor: pointer;
 
