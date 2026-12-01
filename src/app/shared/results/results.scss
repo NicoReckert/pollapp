@@ -1,0 +1,77 @@
+.results {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 313px;
+    gap: 24px;
+
+    background-color: white;
+
+    &__question {
+        font-family: 'Mulish-Bold';
+        font-size: 18px;
+        line-height: 100%;
+        color: #35273A;
+    }
+
+    &__content {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    &__answers,
+    &__bars,
+    &__percentages {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: column;
+        height: 105px;
+        list-style: none;
+        padding: 0;
+    }
+
+    &__answers {
+        width: 15px;
+    }
+
+    &__bars {
+        width: 255px;
+    }
+
+    &__percentages {
+        width: 31px;
+    }
+
+    &__answer {
+        font-family: 'Mulish-Bold';
+        font-size: 14px;
+        line-height: 100%;
+        color: #35273A;
+    }
+
+    &__bar-item {
+        width: 255px;
+        height: 14px;
+        background-color: #EDEDED;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    &__bar {
+        height: 14px;
+        background-color: #FFB770;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    &__percentage {
+        font-family: 'Mulish-ExtraBold';
+        font-size: 14px;
+        line-height: 100%;
+        color: #D79451;
+    }
+}

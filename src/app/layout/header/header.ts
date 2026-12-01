@@ -10,9 +10,10 @@ import { CheckBox } from '../../shared/check-box/check-box';
 import { Answear } from '../../shared/answear/answear';
 import { HighlightsCard } from '../../shared/highlights-card/highlights-card';
 import { Question } from '../../shared/question/question';
+import { Results } from '../../shared/results/results';
 
 @Component({
-  imports: [Logo, PrimaryButton, SecondaryButton, FilterButton, SurveyStatus, Delete, Edit, CheckBox, Answear, HighlightsCard, Question],
+  imports: [Logo, PrimaryButton, SecondaryButton, FilterButton, SurveyStatus, Delete, Edit, CheckBox, Answear, HighlightsCard, Question, Results],
   selector: 'app-header',
   styleUrl: './header.scss',
   templateUrl: './header.html',
