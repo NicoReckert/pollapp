@@ -1,0 +1,53 @@
+.survey-view {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 12px 20px;
+    gap: 24px;
+    background-color: #D9D9D914;
+    border-radius: 5px 50px 5px 5px;
+
+    &:hover {
+        background-color: #D9D9D929;
+    }
+
+    &__info {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__category {
+        font-family: 'Mulish-Medium';
+        font-size: 16px;
+        line-height: 100%;
+        color: #FFCFA1;
+    }
+
+    &__title {
+        font-family: 'Mulish-Bold';
+        font-size: 24px;
+        line-height: 100%;
+        color: #FFFFFF;
+    }
+
+    &__deadline {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 3px 6px;
+        border-top-right-radius: 14px;
+        background-color: #FFCFA1;
+        align-self: flex-end;
+
+        &-text {
+            font-family: 'Mulish-Medium';
+            font-size: 14px;
+            line-height: 100%;
+            color: #221227;
+        }
+    }
+}

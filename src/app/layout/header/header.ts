@@ -11,9 +11,10 @@ import { Answear } from '../../shared/answear/answear';
 import { HighlightsCard } from '../../shared/highlights-card/highlights-card';
 import { Question } from '../../shared/question/question';
 import { Results } from '../../shared/results/results';
+import { SurveyView } from '../../shared/survey-view/survey-view';
 
 @Component({
-  imports: [Logo, PrimaryButton, SecondaryButton, FilterButton, SurveyStatus, Delete, Edit, CheckBox, Answear, HighlightsCard, Question, Results],
+  imports: [Logo, PrimaryButton, SecondaryButton, FilterButton, SurveyStatus, Delete, Edit, CheckBox, Answear, HighlightsCard, Question, Results, SurveyView],
   selector: 'app-header',
   styleUrl: './header.scss',
   templateUrl: './header.html',
