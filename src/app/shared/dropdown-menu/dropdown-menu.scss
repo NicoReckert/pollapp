@@ -1,0 +1,29 @@
+.dropdown-menu {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 8px 4px;
+    border-radius: 6px;
+    gap: 4px;
+    background-color: #FFFFFF;
+
+    &__item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 4px;
+        border-radius: 6px;
+        border: none;
+        background-color: #FFFFFF;
+        font-family: 'Mulish-Regular';
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 2%;
+        color: #35273A;
+
+        &:hover {
+            background-color: #F4E9FB;
+        }
+    }
+}

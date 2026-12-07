@@ -13,9 +13,10 @@ import { Question } from '../../shared/question/question';
 import { Results } from '../../shared/results/results';
 import { SurveyView } from '../../shared/survey-view/survey-view';
 import { InputField } from '../../shared/input-field/input-field';
+import { DropdownMenu } from '../../shared/dropdown-menu/dropdown-menu';
 
 @Component({
-  imports: [Logo, PrimaryButton, SecondaryButton, FilterButton, SurveyStatus, Delete, Edit, CheckBox, Answear, HighlightsCard, Question, Results, SurveyView, InputField],
+  imports: [Logo, PrimaryButton, SecondaryButton, FilterButton, SurveyStatus, Delete, Edit, CheckBox, Answear, HighlightsCard, Question, Results, SurveyView, InputField, DropdownMenu],
   selector: 'app-header',
   styleUrl: './header.scss',
   templateUrl: './header.html',
