@@ -1,0 +1,35 @@
+.dropdown-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+
+    &__trigger {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 4px 10px;
+        gap: 4px;
+        border: none;
+        background-color: transparent;
+        font-family: 'Mulish-Bold';
+        font-size: 18px;
+        line-height: 100%;
+        color: #FFFFFF;
+    }
+
+    &:hover {
+        .dropdown-filter__icon {
+            content: url('/assets/icons/dropdown-arrow-down-selected.svg');
+        }
+    }
+
+    &--open {
+        &:hover {
+            .dropdown-filter__icon {
+                content: url('/assets/icons/dropdown-arrow-up.svg');
+            }
+        }
+    }
+}
