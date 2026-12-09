@@ -1,0 +1,30 @@
+<div class="create-question">
+    <div class="create-question__question-section">
+        <div class="create-question__header">
+            <p class="create-question__title">1. Question</p>
+            <app-delete></app-delete>
+        </div>
+        <app-input-field></app-input-field>
+    </div>
+    <div class="create-question__answers">
+        <div class="create-question__answers-header">
+            <p class="create-question__answers-title">Answers</p>
+            <label class="create-question__multiple">
+                <input class="create-question__multiple-checkbox" type="checkbox">
+                <p class="create-question__multiple-label">Allow multiple answers.</p>
+            </label>
+        </div>
+        <div class="create-question__answer">
+            <p class="create-question__answer-label">A.</p>
+            <app-input-field></app-input-field>
+            <app-delete></app-delete>
+        </div>
+        <div class="create-question__answer">
+            <p class="create-question__answer-label">B.</p>
+            <app-input-field></app-input-field>
+            <app-delete></app-delete>
+        </div>
+    </div>
+    <button class="create-question__add-answer" type="button">Add answer <img class="create-question__add-answer-icon"
+            src="" alt=""></button>
+</div>

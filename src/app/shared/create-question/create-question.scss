@@ -1,0 +1,91 @@
+.create-question {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+    width: 429px;
+
+    &__question-section {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    &__question-section app-input-field {
+        width: 100%;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    &__title {
+        font-family: 'Mulish-Bold';
+        font-size: 18px;
+        line-height: 100%;
+        color: #FEFDFF;
+    }
+
+    &__answers {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column;
+        width: 100%;
+        gap: 16px;
+
+        &-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        &-title {
+            font-family: 'Mulish-Bold';
+            font-size: 18px;
+            line-height: 100%;
+            color: #FEFDFF;
+        }
+    }
+
+    &__multiple {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 4px;
+
+        &-label {
+            font-family: 'Mulish-Regular';
+            font-size: 14px;
+            line-height: 100%;
+            color: #FFFFFF;
+        }
+    }
+
+    &__answer {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        gap: 8px;
+
+        &-label {
+            font-family: 'Mulish-Bold';
+            font-size: 18px;
+            line-height: 100%;
+            color: #FEFDFF;
+        }
+    }
+
+    &__answer app-input-field {
+        width: 100%;
+    }
+}
