@@ -10,7 +10,7 @@
         <div class="create-question__answers-header">
             <p class="create-question__answers-title">Answers</p>
             <label class="create-question__multiple">
-                <input class="create-question__multiple-checkbox" type="checkbox">
+                <app-check-box></app-check-box>
                 <p class="create-question__multiple-label">Allow multiple answers.</p>
             </label>
         </div>
@@ -25,6 +25,10 @@
             <app-delete></app-delete>
         </div>
     </div>
-    <button class="create-question__add-answer" type="button">Add answer <img class="create-question__add-answer-icon"
-            src="" alt=""></button>
+    <button class="create-question__add-answer" type="button">
+        <div class="create-question__add-answer-content">
+            <p class="create-question__add-answer-text">Add answer</p>
+            <img class="create-question__add-answer-icon" src="assets/icons/add-answer.svg" alt="">
+        </div>
+    </button>
 </div>
