@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,8 @@ import { Component } from '@angular/core';
   styleUrl: './survey-view.scss',
   templateUrl: './survey-view.html',
 })
-export class SurveyView {}
+export class SurveyView {
+  @Input() category = '';
+  @Input() title = '';
+  @Input() deadline = '';
+}

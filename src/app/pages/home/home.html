@@ -13,3 +13,49 @@
         <img class="home__image" src="/assets/img/hero-illustration.svg" alt="">
     </main>
 </section>
+<section class="home__surveys">
+    <h2 class="home__surveys-title">Your surveys</h2>
+    <div class="home__highlights">
+        <p class="home__highlights-title">Ending soon surveys</p>
+        <div class="home__highlights-list">
+            <app-highlights-card [category]="'Team activities'" [title]="'Let’s Plan the Next Team Event Together'"
+                [deadline]="'Ends in 1 Day'">
+            </app-highlights-card>
+            <app-highlights-card [category]="'Health & Wellness'" [title]="'Fit & wellness survey!'"
+                [deadline]="'Ends in 2 Days'">
+            </app-highlights-card>
+            <app-highlights-card [category]="'Gaming & Entertainment'" [title]="'Gaming habits and favorite games!'"
+                [deadline]="'Ends in 3 Days'">
+            </app-highlights-card>
+        </div>
+    </div>
+    <div class="home__survey-section">
+        <div class="home__filters">
+            <div class="home__filter-buttons">
+                <app-filter-button>Active survey</app-filter-button>
+                <app-filter-button>Past survey</app-filter-button>
+            </div>
+            <app-dropdown-filter></app-dropdown-filter>
+        </div>
+        <div class="home__survey-list">
+            <app-survey-view [category]="'Team activities'" [title]="'Let’s Plan the Next Team Event Together'"
+                [deadline]="'Ends in 1 Day'">
+            </app-survey-view>
+            <app-survey-view [category]="'Gaming'" [title]="'Gaming habits and favorite games!'"
+                [deadline]="'Ends in 3 Day'">
+            </app-survey-view>
+            <app-survey-view [category]="'Gaming'" [title]="'Gaming habits and favorite games!'"
+                [deadline]="'Ends in 3 Day'">
+            </app-survey-view>
+            <app-survey-view [category]="'Healthy Lifestyle'" [title]="'Healthier future: Fit & wellness survey!'"
+                [deadline]="'Ends in 2 Day'">
+            </app-survey-view>
+            <app-survey-view [category]="'Healthy Lifestyle'" [title]="'Healthier future: Fit & wellness survey!'"
+                [deadline]="'Ends in 2 Day'">
+            </app-survey-view>
+            <app-survey-view [category]="'Team activities'" [title]="'Let’s Plan the Next Team Event Together'"
+                [deadline]="'Ends in 1 Day'">
+            </app-survey-view>
+        </div>
+    </div>
+</section>

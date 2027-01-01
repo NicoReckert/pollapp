@@ -3,13 +3,14 @@
     flex-direction: column;
     width: 100%;
     flex: 1;
+    padding: 0 111px;
 
     &__header {
         display: flex;
         justify-content: flex-start;
         align-items: center;
         width: 100%;
-        padding: 48px 111px;
+        padding: 48px 0px;
     }
 
     &__main {
@@ -17,6 +18,7 @@
         justify-content: center;
         align-items: center;
         gap: 32px;
+        margin-bottom: 90px;
     }
 
     &__content {
@@ -40,5 +42,74 @@
         font-size: 24px;
         line-height: 100%;
         color: #FFFFFF;
+    }
+
+    &__surveys {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin-bottom: 90px;
+
+        &-title {
+            font-family: 'NerkoOne-Regular';
+            font-size: 72px;
+            line-height: 100%;
+            color: #FFB770;
+            margin-bottom: 80px;
+        }
+    }
+
+    &__highlights {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-direction: column;
+        width: 1042px;
+        gap: 32px;
+        margin-bottom: 32px;
+
+        &-title {
+            font-family: 'Mulish-Medium';
+            font-size: 32px;
+            line-height: 100%;
+            color: #FFFFFF;
+        }
+
+        &-list {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+        }
+    }
+
+    &__survey-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 1042px;
+        gap: 32px;
+    }
+
+    &__filters {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    &__filter-buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+    }
+
+    &__survey-list{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
     }
 }
