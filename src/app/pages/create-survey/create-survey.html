@@ -1,36 +1,44 @@
 <section class="create-survey">
-    <header class="create-survey__header">
-        <app-survey-status></app-survey-status>
-        <div class="create-survey__header-content">
-            <h1 class="create-survey__title">Create new survey</h1>
-            <app-secondary-button></app-secondary-button>
-        </div>
-    </header>
-    <div class="create-survey__content">
-        <div class="create-survey__form">
-            <div class="create-survey__settings">
-                <p class="create-survey__label">Survey name</p>
-                <div class="create-survey__input-group">
-                    <app-input-field></app-input-field>
-                    <app-delete></app-delete>
+    <div class="create-survey__main">
+        <header class="create-survey__header">
+            <app-survey-status variant="draft"></app-survey-status>
+            <div class="create-survey__header-content">
+                <h1 class="create-survey__title">Create new survey</h1>
+                <app-secondary-button variant="cancel">Cancel</app-secondary-button>
+            </div>
+        </header>
+        <div class="create-survey__content">
+            <div class="create-survey__details">
+                <div class="create-survey__settings">
+                    <p class="create-survey__label">Survey name</p>
+                    <div class="create-survey__input-group">
+                        <app-input-field class="create-survey__name-input"></app-input-field>
+                        <app-delete></app-delete>
+                    </div>
+                    <div class="create-survey__date-section">
+                        <div class="create-survey__date-group">
+                            <p class="create-survey__label">Set end date (optional)</p>
+                            <div class="create-survey__input-group">
+                                <app-input-field class="create-survey__date-input"></app-input-field>
+                                <app-delete></app-delete>
+                            </div>
+                        </div>
+                        <app-dropdown></app-dropdown>
+                    </div>
                 </div>
-                <div class="create-survey__date-section">
-                    <p class="create-survey__label">Set end date (optional)</p>
-                    <app-dropdown></app-dropdown>
-                </div>
-                <div class="create-survey__input-group">
-                    <app-input-field></app-input-field>
-                    <app-delete></app-delete>
+                <div class="create-survey__description">
+                    <p class="create-survey__label">Describing text (optional)</p>
+                    <div class="create-survey__input-group">
+                        <app-input-field class="create-survey__description-input"></app-input-field>
+                        <app-delete></app-delete>
+                    </div>
                 </div>
             </div>
-            <app-create-question></app-create-question>
-        </div>
-        <div class="create-survey__description">
-            <p class="create-survey__label">Describing text (optional)</p>
-            <div class="create-survey__input-group">
-                <app-input-field></app-input-field>
-                <app-delete></app-delete>
+            <div class="create-survey__questions">
+                <app-create-question></app-create-question>
+                <app-secondary-button variant="add">Add next question</app-secondary-button>
             </div>
         </div>
+        <app-primary-button class="create-survey__publish-button">Publish</app-primary-button>
     </div>
 </section>

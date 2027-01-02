@@ -6,9 +6,8 @@
     flex-shrink: 0;
     width: 15px;
     height: 15px;
-    border: 1.5px solid #35273A;
+    border: 1.5px solid var(--checkbox-border-color, #35273A);
     border-radius: 3px;
-    background-color: #FFFFFF;
     cursor: pointer;
 
     &:hover {

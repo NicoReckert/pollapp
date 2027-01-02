@@ -1,1 +1,2 @@
-<button class="secondary-button">Add option</button>
+<button class="secondary-button" [class.secondary-button--with-icon]="hasIcon"><ng-content></ng-content><img class="secondary-button__icon" [src]="iconSrc"
+        alt=""></button>

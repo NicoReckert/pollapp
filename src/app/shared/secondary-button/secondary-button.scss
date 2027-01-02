@@ -11,6 +11,10 @@
     background-color: #FFB7704D;
     border: none;
 
+    &--with-icon {
+        gap: 10px;
+    }
+
     &:hover {
         background-color: #FFB77099;
     }
